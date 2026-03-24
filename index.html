@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="description" content="AYT Academy — онлайн-обучение Корану: чтение с нуля, индивидуальные и групповые занятия, путь хифза, контроль прогресса и бережное сопровождение на каждом этапе.">
+  <meta name="theme-color" content="#0F2E2A">
+  <meta name="format-detection" content="telephone=no">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AYT ACADEMY | Обучение Корану онлайн">
+  <meta property="og:description" content="От чтения с нуля до полного заучивания. Результат за 3–5 месяцев или путь хифза за 2–4 года.">
+  <meta property="og:locale" content="ru_RU">
+  <title>AYT ACADEMY | Обучение Корану онлайн</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true">
+    <span id="scroll-progress-bar"></span>
+  </div>
+
+  <!-- Premium loader with brand pulse and shimmer. -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader__orb"></div>
+    <div class="preloader__brand">
+      <span class="preloader__logo">AYT</span>
+      <span class="preloader__text">ACADEMY</span>
+    </div>
+    <div class="preloader__line"></div>
+  </div>
+
+  <div class="menu-backdrop" id="menu-backdrop" hidden></div>
+
+  <div class="site-shell">
+    <header class="header" id="top">
+      <div class="container header__inner">
+        <a class="logo" href="#hero" aria-label="AYT Academy">
+          <span class="logo__mark">AYT</span>
+          <span class="logo__text">
+            <strong>AYT ACADEMY</strong>
+            <small>Обучение Корану</small>
+          </span>
+        </a>
+
+        <nav class="nav" id="mobile-menu" aria-label="Основная навигация">
+          <div class="nav__panel">
+            <div class="nav__meta">
+              <p class="eyebrow eyebrow--nav">Навигация</p>
+              <p class="nav__caption">Премиальный онлайн-формат для тех, кто хочет двигаться к цели спокойно, системно и с реальным результатом.</p>
+            </div>
+
+            <div class="nav__links">
+              <a class="nav__link" href="#program" style="--nav-delay: 0ms;">Программа</a>
+              <a class="nav__link" href="#benefits" style="--nav-delay: 60ms;">Преимущества</a>
+              <a class="nav__link" href="#steps" style="--nav-delay: 120ms;">Как проходит</a>
+              <a class="nav__link" href="#contact" style="--nav-delay: 180ms;">Контакты</a>
+            </div>
+
+            <a class="button button--primary nav__button" href="https://instagram.com/ayt.academy" target="_blank" rel="noreferrer">Написать в Instagram</a>
+          </div>
+        </nav>
+
+        <div class="header__actions">
+          <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobile-menu">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero: cinematic first screen with layered depth and key proof points. -->
+      <section class="hero" id="hero">
+        <div class="hero__ambient hero__ambient--one"></div>
+        <div class="hero__ambient hero__ambient--two"></div>
+        <div class="hero__ambient hero__ambient--three"></div>
+        <div class="hero__mesh"></div>
+
+        <div class="container hero__grid">
+          <div class="hero__content reveal reveal--hero">
+            <p class="eyebrow">AYT ACADEMY | Онлайн-школа</p>
+            <h1>Обучение Корану онлайн</h1>
+            <p class="hero__subtitle">От чтения с нуля до полного заучивания</p>
+            <p class="hero__description">Результат за 3–5 месяцев или путь хифза за 2–4 года. Структурированный формат, гибкий график и сопровождение, которое помогает двигаться стабильно.</p>
+
+            <div class="hero__actions">
+              <a class="button button--primary" href="https://instagram.com/ayt.academy" target="_blank" rel="noreferrer">Записаться</a>
+              <a class="button button--secondary" href="#program">Смотреть программу</a>
+            </div>
+
+            <div class="hero__chips stagger-group">
+              <article class="hero-chip glass reveal">
+                <span class="hero-chip__label">Результат</span>
+                <strong>3–5 месяцев</strong>
+                <p>До уверенного чтения с нуля.</p>
+              </article>
+
+              <article class="hero-chip glass reveal">
+                <span class="hero-chip__label">Траектория</span>
+                <strong>2–4 года</strong>
+                <p>Спокойный и системный путь хифза.</p>
+              </article>
+
+              <article class="hero-chip glass reveal">
+                <span class="hero-chip__label">Формат</span>
+                <strong>Онлайн</strong>
+                <p>Индивидуально и в группах.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="hero__panel reveal reveal--hero reveal--delay">
+            <div class="hero-card glass">
+              <div class="hero-card__head">
+                <span class="hero-card__label">Траектория обучения</span>
+                <span class="hero-card__badge">Premium online</span>
+              </div>
+
+              <div class="hero-card__stats">
+                <article>
+                  <strong>3–5</strong>
+                  <span>месяцев до чтения с нуля</span>
+                </article>
+                <article>
+                  <strong>2–4</strong>
+                  <span>года на путь хифза</span>
+                </article>
+              </div>
+
+              <div class="hero-card__depth">
+                <div class="hero-card__orbit">
+                  <div class="hero-card__orbit-ring"></div>
+                  <div class="hero-card__center">
+                    <span>Quran</span>
+                    <strong>Online</strong>
+                  </div>
+                </div>
+
+                <div class="hero-card__notes">
+                  <div class="hero-note">
+                    <span>Для кого</span>
+                    <strong>Братья, сёстры, дети</strong>
+                  </div>
+                  <div class="hero-note">
+                    <span>Сопровождение</span>
+                    <strong>Контроль прогресса на каждом этапе</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Program overview with filled icons and premium hover depth. -->
+      <section class="section section--program" id="program">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">О программе</p>
+            <h2>Выберите путь, который подходит именно вам</h2>
+            <p>Каждый блок программы выстроен так, чтобы путь был понятным, комфортным и визуально ощущался как движение вперёд, а не как хаотичный набор уроков.</p>
+          </div>
+
+          <div class="program-grid stagger-group">
+            <article class="info-card glass reveal">
+              <div class="info-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M6.25 4A3.25 3.25 0 0 0 3 7.25v10.5A2.25 2.25 0 0 0 5.25 20H20a1 1 0 1 0 0-2H6.25A1.25 1.25 0 0 1 5 16.75v-9.5A1.25 1.25 0 0 1 6.25 6H20a1 1 0 1 0 0-2H6.25Zm2.25 4a.75.75 0 0 0 0 1.5H16a.75.75 0 0 0 0-1.5H8.5Zm0 3a.75.75 0 0 0 0 1.5H14a.75.75 0 0 0 0-1.5H8.5Z"></path>
+                </svg>
+              </div>
+              <h3>Чтение</h3>
+              <p>Пошаговый старт с нуля до уверенного чтения и результата за 3–5 месяцев.</p>
+            </article>
+
+            <article class="info-card glass reveal">
+              <div class="info-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M11.4 2.7a1 1 0 0 1 1.2 0l2.2 1.7 2.8.4a1 1 0 0 1 .8.8l.4 2.8 1.7 2.2a1 1 0 0 1 0 1.2l-1.7 2.2-.4 2.8a1 1 0 0 1-.8.8l-2.8.4-2.2 1.7a1 1 0 0 1-1.2 0l-2.2-1.7-2.8-.4a1 1 0 0 1-.8-.8l-.4-2.8-1.7-2.2a1 1 0 0 1 0-1.2l1.7-2.2.4-2.8a1 1 0 0 1 .8-.8l2.8-.4 2.2-1.7Zm.6 5.1a.75.75 0 0 0-.68.43L9.7 11.68a.75.75 0 0 0 .67 1.07h1.18l-.92 3.02a.75.75 0 0 0 1.32.67l3.05-4.58a.75.75 0 0 0-.62-1.16h-1.27l1.47-2.2A.75.75 0 0 0 12 7.8Z"></path>
+                </svg>
+              </div>
+              <h3>Хифз</h3>
+              <p>Планомерное заучивание с сопровождением преподавателя на дистанции 2–4 года.</p>
+            </article>
+
+            <article class="info-card glass reveal">
+              <div class="info-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M8.5 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm7 0a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5ZM3.5 19a4.5 4.5 0 0 1 9 0v.5a1 1 0 0 1-1 1h-7a1 1 0 0 1-1-1V19Zm10 1.5a1 1 0 0 1-1-1V18a4 4 0 0 0-1.25-2.9 4.5 4.5 0 0 1 6.75 3.9v.5a1 1 0 0 1-1 1h-3.5Z"></path>
+                </svg>
+              </div>
+              <h3>Формат</h3>
+              <p>Индивидуальные и групповые занятия с гибким расписанием под ваш ритм жизни.</p>
+            </article>
+
+            <article class="info-card glass reveal">
+              <div class="info-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 4.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM7 6a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4Zm-10 6.5A3.5 3.5 0 0 0 3.5 16v2.25A1.75 1.75 0 0 0 5.25 20h3.09a4.8 4.8 0 0 1-.34-1.75V16c0-1.35.56-2.57 1.47-3.5H7Zm5 0A3.5 3.5 0 0 0 8.5 16v2.25A1.75 1.75 0 0 0 10.25 20h3.5a1.75 1.75 0 0 0 1.75-1.75V16a3.5 3.5 0 0 0-3.5-3.5Zm5 0h-2.47A4.97 4.97 0 0 1 16 16v2.25c0 .62-.12 1.21-.34 1.75h3.09a1.75 1.75 0 0 0 1.75-1.75V16A3.5 3.5 0 0 0 17 12.5Z"></path>
+                </svg>
+              </div>
+              <h3>Для кого</h3>
+              <p>Братья, сёстры и дети — программа адаптируется под возраст, цель и темп ученика.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Benefits section with richer depth and staggered reveal. -->
+      <section class="section" id="benefits">
+        <div class="container benefits-layout">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Преимущества</p>
+            <h2>Комфортный формат, который помогает не останавливаться</h2>
+            <p>Мы проектируем обучение так, чтобы оно ощущалось современно, спокойно и собранно: без перегруза, но с постоянным чувством движения к цели.</p>
+          </div>
+
+          <div class="benefits-list stagger-group">
+            <article class="benefit-item reveal">
+              <span class="benefit-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M6 5.25A2.25 2.25 0 0 1 8.25 3h7.5A2.25 2.25 0 0 1 18 5.25V14h1.25A1.75 1.75 0 0 1 21 15.75v.5A2.75 2.75 0 0 1 18.25 19H5.75A2.75 2.75 0 0 1 3 16.25v-.5A1.75 1.75 0 0 1 4.75 14H6V5.25Zm1.5 0V14h9V5.25a.75.75 0 0 0-.75-.75h-7.5a.75.75 0 0 0-.75.75Z"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>Онлайн формат</h3>
+                <p>Учитесь из любой точки мира без потери качества и без сложной логистики.</p>
+              </div>
+            </article>
+
+            <article class="benefit-item reveal">
+              <span class="benefit-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm.75 4.5a.75.75 0 0 0-1.5 0v4.1c0 .2.08.39.22.53l2.75 2.75a.75.75 0 1 0 1.06-1.06l-2.53-2.54V7.5Z"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>Гибкий график</h3>
+                <p>Подбираем удобное время и комфортный темп, чтобы занятия естественно встроились в день.</p>
+              </div>
+            </article>
+
+            <article class="benefit-item reveal">
+              <span class="benefit-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 3.5a4.25 4.25 0 1 0 0 8.5 4.25 4.25 0 0 0 0-8.5Zm-7 15a6.25 6.25 0 0 1 12.5 0 .75.75 0 0 1-.75.75H5.75A.75.75 0 0 1 5 18.5Z"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>Индивидуальный подход</h3>
+                <p>Программа, преподаватель и уровень нагрузки подбираются под конкретную цель ученика.</p>
+              </div>
+            </article>
+
+            <article class="benefit-item reveal">
+              <span class="benefit-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M13.1 2.85a.75.75 0 0 1 .67 1.09L11.36 8.75H15.5a1.5 1.5 0 0 1 1.16 2.44l-5.43 6.51a.75.75 0 0 1-1.31-.67l1.35-4.53H8.5a1.5 1.5 0 0 1-1.3-2.24l4.6-6.99a.75.75 0 0 1 1.3-.42Z"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>Быстрый результат</h3>
+                <p>Чёткая система уроков и обратная связь помогают быстрее выйти к устойчивой практике.</p>
+              </div>
+            </article>
+
+            <article class="benefit-item reveal">
+              <span class="benefit-item__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2.75 5.5 5.2v4.36c0 4.2 2.53 7.96 6.5 9.69 3.97-1.73 6.5-5.5 6.5-9.7V5.21L12 2.75Zm0 4a2.25 2.25 0 1 1 0 4.5 2.25 2.25 0 0 1 0-4.5Zm-3.25 9.18c.32-1.63 1.6-2.68 3.25-2.68s2.93 1.05 3.25 2.68A8.66 8.66 0 0 1 12 17.72a8.66 8.66 0 0 1-3.25-1.79Z"></path>
+                </svg>
+              </span>
+              <div>
+                <h3>Опытные преподаватели</h3>
+                <p>Наставники ведут бережно, дисциплинированно и последовательно, удерживая фокус на прогрессе.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sticky scroll stage: Apple-like section where progress changes while layout stays pinned. -->
+      <section class="section section--steps" id="steps">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Как проходит обучение</p>
+            <h2>Понятный путь от записи до стабильного прогресса</h2>
+            <p>На больших экранах блок работает как scroll-story: секция фиксируется, а шаги раскрываются по мере прокрутки. На мобильных всё остаётся лёгким и удобным.</p>
+          </div>
+
+          <div class="steps-experience" id="steps-experience">
+            <div class="steps-experience__sticky">
+              <div class="steps-overview glass reveal" id="steps-overview">
+                <p class="eyebrow">Пошагово</p>
+                <span class="steps-overview__index" id="steps-current-index">01</span>
+                <h3 id="steps-current-title">Запись через Instagram</h3>
+                <p id="steps-current-description">Вы оставляете заявку в Instagram и получаете быстрый ответ по формату обучения, времени и старту занятий.</p>
+                <a class="steps-overview__link" href="https://instagram.com/ayt.academy" target="_blank" rel="noreferrer">Открыть @ayt.academy</a>
+              </div>
+
+              <div class="steps" id="steps-track">
+                <div class="steps__line" aria-hidden="true">
+                  <span class="steps__progress"></span>
+                </div>
+
+                <article class="step-card reveal js-step is-active" data-index="01" data-title="Запись через Instagram" data-description="Вы оставляете заявку в Instagram и получаете быстрый ответ по формату обучения, времени и старту занятий.">
+                  <div class="step-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M20.68 3.32a1.5 1.5 0 0 0-1.54-.36L4.38 8.42a1.5 1.5 0 0 0 .09 2.84l5.13 1.61 1.61 5.13a1.5 1.5 0 0 0 2.84.09l5.46-14.76a1.5 1.5 0 0 0-.83-1.91Zm-9.64 8.72-2.98-.94 8.54-3.16-5.56 4.1Zm1.86 1.86-.94-2.98 4.1-5.56-3.16 8.54Z"></path>
+                    </svg>
+                  </div>
+                  <span class="step-card__number">01</span>
+                  <h3>Запись через Instagram</h3>
+                  <p>Первый контакт быстрый и понятный: без сложных форм и лишних шагов.</p>
+                </article>
+
+                <article class="step-card reveal js-step" data-index="02" data-title="Подбор преподавателя" data-description="Подбираем преподавателя и траекторию под уровень, возраст, цель, темп обучения и удобный график ученика.">
+                  <div class="step-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 4a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm-7 14a7 7 0 1 1 14 0 .75.75 0 0 1-.75.75H5.75A.75.75 0 0 1 5 18Zm14.25-10.5a.75.75 0 0 1 .75.75v1h1a.75.75 0 0 1 0 1.5h-1v1a.75.75 0 0 1-1.5 0v-1h-1a.75.75 0 0 1 0-1.5h1v-1a.75.75 0 0 1 .75-.75Z"></path>
+                    </svg>
+                  </div>
+                  <span class="step-card__number">02</span>
+                  <h3>Подбор преподавателя</h3>
+                  <p>Учитываем не только уровень, но и личную цель, чтобы маршрут был реалистичным.</p>
+                </article>
+
+                <article class="step-card reveal js-step" data-index="03" data-title="Начало обучения" data-description="Старт проходит в комфортном темпе с понятной программой уроков, домашней практикой и прозрачными ожиданиями по результату.">
+                  <div class="step-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M7 4.75A1.75 1.75 0 0 1 8.75 3h6.5A1.75 1.75 0 0 1 17 4.75v14.5A1.75 1.75 0 0 1 15.25 21h-6.5A1.75 1.75 0 0 1 7 19.25V4.75Zm3.11 3.16a.75.75 0 0 0-1.11.66v5.86a.75.75 0 0 0 1.11.66l4.98-2.93a.75.75 0 0 0 0-1.32L10.11 7.91Z"></path>
+                    </svg>
+                  </div>
+                  <span class="step-card__number">03</span>
+                  <h3>Начало обучения</h3>
+                  <p>Вы начинаете системно, без перегруза, но с ощущением уверенного движения вперёд.</p>
+                </article>
+
+                <article class="step-card reveal js-step" data-index="04" data-title="Контроль прогресса" data-description="Мы отслеживаем результат, поддерживаем дисциплину и при необходимости корректируем маршрут, чтобы сохранять темп и качество.">
+                  <div class="step-card__icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M4.75 20A1.75 1.75 0 0 1 3 18.25V5.75A1.75 1.75 0 0 1 4.75 4h14.5A1.75 1.75 0 0 1 21 5.75v12.5A1.75 1.75 0 0 1 19.25 20H4.75Zm2.5-3.75h1.5v-4.5h-1.5v4.5Zm3.75 0h1.5V8.5H11v7.75Zm3.75 0h1.5v-5.5h-1.5v5.5Z"></path>
+                    </svg>
+                  </div>
+                  <span class="step-card__number">04</span>
+                  <h3>Контроль прогресса</h3>
+                  <p>Путь остаётся прозрачным: видно, где вы сейчас и к чему идёте дальше.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Final CTA with stronger glow and polished conversion focus. -->
+      <section class="section" id="contact">
+        <div class="container">
+          <div class="cta-box reveal">
+            <div>
+              <p class="eyebrow">Старт сегодня</p>
+              <h2>Начни обучение уже сегодня</h2>
+              <p>Сделайте первый шаг к уверенной практике чтения или к большому пути хифза вместе с AYT Academy. Нажмите, напишите в Instagram и получите быстрый ответ.</p>
+            </div>
+            <a class="button button--primary" href="https://instagram.com/ayt.academy" target="_blank" rel="noreferrer">@ayt.academy</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <a class="logo logo--footer" href="#hero" aria-label="AYT Academy">
+          <span class="logo__mark">AYT</span>
+          <span class="logo__text">
+            <strong>AYT Academy</strong>
+            <small>Обучение Корану</small>
+          </span>
+        </a>
+
+        <a class="footer__link" href="https://instagram.com/ayt.academy" target="_blank" rel="noreferrer">Instagram: @ayt.academy</a>
+        <p class="footer__copy">© 2026 AYT Academy. Все права защищены.</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
